@@ -47,3 +47,6 @@ Team project by Alzahraa Alnasser, Aljouri Alshehri and Noor Aljassas. This indi
 - Antonio, N., de Almeida, A., & Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief*, 22, 41–49. https://doi.org/10.1016/j.dib.2018.11.126
 - [Pandas documentation](https://pandas.pydata.org/docs/)
 - [Scikit-learn documentation](https://scikit-learn.org/stable/)
+
+- ## Portfolio Author
+Noor Aljassas
